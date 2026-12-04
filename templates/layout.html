@@ -11,7 +11,7 @@
     <link rel="icon" href="/static/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
     <link rel="manifest" href="/static/manifest.json" crossorigin="use-credentials">
-    <meta name="theme-color" content="#f9a8d4">
+    <meta name="theme-color" content="#0ea5e9">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
     <!-- Dark mode initialization (must run before body renders to prevent flash) -->
@@ -195,13 +195,13 @@
             } else if (theme === 'light') {
                 document.documentElement.classList.remove('dark');
                 localStorage.setItem('theme', 'light');
-                document.querySelector('meta[name="theme-color"]').content = '#f9a8d4';
+                document.querySelector('meta[name="theme-color"]').content = '#0ea5e9';
             } else {
                 // 'system' - remove stored preference
                 localStorage.removeItem('theme');
                 const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
                 document.documentElement.classList.toggle('dark', prefersDark);
-                document.querySelector('meta[name="theme-color"]').content = prefersDark ? '#1c1917' : '#f9a8d4';
+                document.querySelector('meta[name="theme-color"]').content = prefersDark ? '#1c1917' : '#0ea5e9';
             }
         }
 
