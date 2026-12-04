@@ -1,6 +1,6 @@
 {
-  "name": "Koffan Shopping List",
-  "short_name": "Koffan",
+  "name": "Shopping",
+  "short_name": "Shopping",
   "description": "Shopping list management app",
   "start_url": "/",
   "display": "standalone",

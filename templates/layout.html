@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Koffan Shopping List</title>
+    <title>Shopping</title>
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/png" href="/static/favicon-96.png?v=2" sizes="96x96">
@@ -148,7 +148,7 @@
             }
             window.currentLang = stored && window.translations[stored] ? stored : window.pageLang;
             // Set page title based on language
-            document.title = window.translations[window.currentLang]?.list?.title || 'Koffan Shopping List';
+            document.title = window.translations[window.currentLang]?.list?.title || 'Shopping';
             // Also set html lang attribute
             document.documentElement.lang = window.currentLang;
         })();
