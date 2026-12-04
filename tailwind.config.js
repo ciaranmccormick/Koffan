@@ -19,7 +19,23 @@ module.exports = {
     theme: {
         extend: {
             colors: {
-                primary: '#f9a8d4',
+                // Templates reference the `pink` scale directly (bg-pink-400 etc).
+                // Overridden here with Tailwind's `sky` values so no template
+                // changes are needed to re-theme: homelab blue/slate instead of
+                // the stock pink/kitten branding.
+                pink: {
+                    50: '#f0f9ff',
+                    100: '#e0f2fe',
+                    200: '#bae6fd',
+                    300: '#7dd3fc',
+                    400: '#38bdf8',
+                    500: '#0ea5e9',
+                    600: '#0284c7',
+                    700: '#0369a1',
+                    800: '#075985',
+                    900: '#0c4a6e'
+                },
+                primary: '#38bdf8',
                 uncertain: '#fef3c7'
             }
         }
